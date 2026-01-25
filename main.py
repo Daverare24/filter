@@ -30,7 +30,7 @@ def apply_color_filter(image, filter_type):
 
 
 # 🔹 Provide a valid image path
-image_path = "image.jpg"
+image_path = "redrawing-this-bachira-manga-panel-cause-hes-so-cute-v0-ueos1f551cxd1.jpg"
 image = cv2.imread(image_path)
 
 if image is None:
